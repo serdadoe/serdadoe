@@ -48,4 +48,6 @@ I design systems that connect messaging platforms, LLMs, and databases into work
 
 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/abdul-malik-amrulloh-bb4ba7a7/)
 
+![Profile views](https://komarev.com/ghpvc/?username=serdadoe&color=blueviolet&style=flat)
+
 </div>
