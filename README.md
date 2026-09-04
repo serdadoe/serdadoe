@@ -2,7 +2,8 @@
 
 # Hi, I'm Amar 👋
 
-**Automation / AI Workflow Builder** — I design systems that connect messaging platforms, LLMs, and databases into working automation, without always reaching for a full custom backend.
+**Automation / AI Workflow Builder**
+I design systems that connect messaging platforms, LLMs, and databases into working automation, without always reaching for a full custom backend.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdul-malik-amrulloh-bb4ba7a7/)
 
@@ -15,7 +16,7 @@
 **[Telegram RAG Bot](https://github.com/serdadoe/telegram-rag-bot)** — a Telegram group assistant that turns a group's own chat history into a searchable knowledge base and answers questions about it.
 
 - Retrieval-augmented `/ask` combining **vector search + keyword search (Reciprocal Rank Fusion) + reply-thread graph traversal**, so answers pull in the full conversational context, not just the closest single message
-- Ingests text, images, PDFs, and office documents automatically — Gemini vision handles OCR/description, everything gets embedded and stored
+- Ingests text, images, PDFs, and office documents automatically. Gemini vision handles OCR/description, everything gets embedded and stored
 - Auto-detects job postings from shared links and reposts them as structured alerts
 - Classifies and tracks payment/payout proof screenshots shared in the group
 - Built entirely as one **n8n** workflow — no custom server
