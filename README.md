@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Abdul 👋
+# Hi, I'm Amar 👋
 
 **Automation / AI Workflow Builder** — I design systems that connect messaging platforms, LLMs, and databases into working automation, without always reaching for a full custom backend.
 
